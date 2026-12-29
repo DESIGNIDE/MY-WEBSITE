@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Version 117. Icons: Phosphor Icons, MIT License -->
+<!-- Version 131. Icons: Phosphor Icons, MIT License -->
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
@@ -2418,6 +2418,82 @@ html[dir=rtl] #contactModal .ec a{flex-direction:row}
 #contactModal .gt label{margin:18px 0 8px;font-size:16px;font-weight:600}#contactModal .enquiry .gt input,#contactModal .gt input{width:170px;text-transform:uppercase;letter-spacing:.12em}
 #contactModal .gt-s{border:0;background:none;padding:8px 0;min-height:44px;font:inherit;font-size:15.5px;font-weight:600;color:#006EA6;text-decoration:underline;text-underline-offset:4px;text-align:start;cursor:pointer}#contactModal .gt-s:hover{color:#111827}#contactModal .gt .gt-e{margin-top:8px}
 @media(max-width:560px){#contactModal .gt-i{margin-inline-end:50px!important}#contactModal .enquiry .gt input,#contactModal .gt input{width:140px}}
+
+/* the fourth service beside the programme types */
+.v #courses .cc-svc{display:inline-flex;align-items:center;min-height:46px;color:#5B6470;font-size:18px;font-weight:600;line-height:1.2;border-bottom:3px solid transparent;text-decoration:none;transition:color .25s ease}
+.v #courses .cc-svc:hover{color:#111827}
+@media(min-width:981px) and (max-width:1320px){.v #courses .cc-top{flex-wrap:wrap}}
+@media(max-width:620px){.v #courses .cc-types{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;overflow:visible}.v #courses .cc-svc{justify-content:center;text-align:center;font-size:14.5px}}
+
+/* education management service */
+.v #education-management{background:#F3F4F6;color:#111827;padding-block:clamp(80px,8vw,124px)}
+.v #education-management>.wrap{width:min(1180px,92%);max-width:1180px}
+.v #education-management .eyebrow{color:#4A5560}
+.v #education-management h2{color:#111827;margin:14px auto 12px;text-align:center;text-wrap:balance}
+.v #education-management .lead{color:#4A5560;max-width:860px;margin-inline:auto;text-align:center;text-wrap:balance}
+.ed-v{position:relative;margin:clamp(36px,4vw,56px) 0 0;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#fff;border:1px solid #E1E5EA}
+.ed-v img{display:block;width:100%;height:100%;object-fit:cover}
+.v #education-management .ed-d{max-width:900px;margin:clamp(30px,3.2vw,46px) auto 0;font-size:18px;line-height:1.75;color:#374151;text-align:center;text-wrap:pretty}
+.v #education-management h3{margin:clamp(30px,3.2vw,46px) 0 0;padding-top:clamp(26px,2.6vw,36px);border-top:1px solid #D3D8DE;font-size:20px;line-height:1.4;color:#111827;text-align:center}
+.ed-s{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;gap:14px clamp(32px,5vw,72px);margin:20px 0 0;padding:0;list-style:none}
+.ed-s li{display:flex;gap:12px;font-size:17px;line-height:1.5;color:#374151}
+.ed-s li::before{content:"";flex:none;width:7px;height:7px;margin-top:.55em;border-radius:50%;background:#00AEFF}
+.ed-b.fc4{position:static;inset:auto;width:auto;height:auto;transform:none;animation:none;opacity:1;margin:clamp(32px,3.4vw,48px) 0 0;text-align:center}
+html[dir=rtl] #education-management *{letter-spacing:0!important}
+@media(max-width:860px){.ed-s{grid-template-columns:minmax(0,max-content);gap:12px}}
+@media(max-width:620px){.ed-v{border-radius:20px}.v #education-management .ed-d{font-size:16.5px}.ed-s li{font-size:16px}}
+.v #education-management>.wrap+.ed-v{width:100%;aspect-ratio:2.2;max-height:86vh;border:0;border-radius:0}
+@media(max-width:620px){.v #education-management>.wrap+.ed-v{aspect-ratio:16/10}}
+.v #education-management .ed-d{max-width:900px;text-wrap:balance}
+.v #education-management h3{max-width:900px;margin-inline:auto}
+.ed-s{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;max-width:900px;margin:18px auto 0}
+.ed-s li{display:block;padding:15px 0;text-align:center;border-bottom:1px solid #DDE1E6;text-wrap:balance}
+.ed-s li:nth-last-child(-n+2){border-bottom:0}
+.ed-s li::before{display:none}
+@media(max-width:860px){.ed-s{grid-template-columns:minmax(0,1fr);gap:0;max-width:520px}.ed-s li:nth-last-child(2){border-bottom:1px solid #DDE1E6}.ed-s li{padding:13px 0}}
+
+/* education case study: row and window */
+.ed-c{margin:clamp(28px,3vw,42px) auto 0;max-width:900px;padding-top:clamp(26px,2.6vw,36px);border-top:1px solid #D3D8DE;text-align:center}
+.v #education-management .ed-c h4{margin:0;font-size:17px;line-height:1.4;font-weight:700;color:#111827}
+.v #education-management .ed-c p{margin:6px auto 0;font-size:16px;line-height:1.6;color:#4A5560;text-wrap:balance}
+.ed-c button{margin-top:18px;min-height:46px;padding:0 24px;border:1px solid #111827;border-radius:99px;background:none;color:#111827;font:inherit;font-size:16px;font-weight:600;cursor:pointer;transition:background .25s ease,color .25s ease}
+.ed-c button:hover{background:#111827;color:#fff}
+#caseModal{display:flex;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
+#caseModal.open{opacity:1;visibility:visible;transition:opacity .25s ease}
+.ecs-w{position:relative;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);grid-template-rows:minmax(0,auto);width:min(1080px,94%);max-height:calc(94vh / var(--z,1));overflow:hidden;background:#fff;box-shadow:0 50px 120px -30px rgba(3,12,26,.55);transform:translateY(14px);transition:transform .3s cubic-bezier(.2,.7,.2,1);text-align:start}
+#caseModal.open .ecs-w{transform:none}
+.ecs-a{background:#E2E5E3;color:#2B2F2D;padding:clamp(30px,3.2vw,46px);overflow-y:auto;min-height:0}
+.ecs-a h3{margin:0 0 18px;font-size:clamp(26px,2.3vw,33px);line-height:1.22;letter-spacing:-.015em;color:#1B1D1C;text-wrap:balance}
+.ecs-f{display:inline-block;margin:0;padding:8px 14px;border:1px solid #1B1D1C;font-size:14.5px;line-height:1.5;font-weight:600;color:#1B1D1C}
+.ecs-a h4{margin:clamp(24px,2.6vw,36px) 0 6px;padding-top:clamp(20px,2vw,28px);border-top:1px solid #B9BFBB;font-size:17px;font-weight:700;color:#1B1D1C}
+.ecs-a h4+p{margin:0;font-size:17px;line-height:1.6;text-wrap:pretty}
+.ecs-b{overflow-y:auto;min-height:0;padding:clamp(56px,4.6vw,68px) clamp(26px,3vw,44px) 28px}
+.ecs-b h4{margin:0 0 4px;font-size:18px;line-height:1.4;font-weight:700;color:#111827}
+.ecs-b ul{list-style:none;margin:0 0 26px;padding:0}
+.ecs-b li{padding:11px 0;border-bottom:1px solid #E5E8EB;font-size:16px;line-height:1.5;color:#374151}
+.ecs-n{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:12px}
+.ecs-n button{min-height:54px;border:1px solid #0E0F0F;border-radius:0;background:#fff;color:#0E0F0F;font:inherit;font-size:17px;font-weight:700;cursor:pointer;transition:background .25s ease,color .25s ease}
+.ecs-n button:hover{background:#F3F4F6}.ecs-n .ecs-p{background:#0E0F0F;color:#fff}.ecs-n .ecs-p:hover{background:#2B2F2D}
+.ecs-x{position:absolute;top:14px;inset-inline-end:14px;z-index:2;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;color:#111827;cursor:pointer}.ecs-x svg{width:22px;height:22px}
+#caseModal :is(button):focus-visible,.ed-c button:focus-visible{outline:3px solid #00AEFF;outline-offset:2px}
+html[dir=rtl] #caseModal *{letter-spacing:0}html[dir=rtl] .ecs-a h3{line-height:1.4}
+@media(max-width:860px){.ecs-w{display:block;width:min(620px,94%);max-height:94vh;max-height:94dvh;overflow-y:auto}.ecs-a{padding:26px 24px 24px;overflow:visible}.ecs-a h3{padding-inline-end:44px}.ecs-b{padding:26px 24px 24px;overflow:visible}}
+@media(max-width:560px){.ecs-a{padding:22px 20px}.ecs-b{padding:22px 20px 20px}.ecs-n button{font-size:16px;padding:0 8px}}
+@media(prefers-reduced-motion:reduce){#caseModal,#caseModal.open,.ecs-w{transition:none}}
+@media(max-width:560px){.ecs-a h3{font-size:24px;padding-inline-end:36px;text-wrap:wrap}.ecs-f{font-size:13.5px;text-wrap:balance}}
+.ed-s{gap:0;margin-top:22px;border-top:1px solid #D3D8DE}
+.ed-s li,.ed-s li:nth-last-child(-n+2){text-align:start;padding:15px 0;border-bottom:1px solid #D3D8DE;text-wrap:wrap}
+.ed-s li:nth-child(even){padding-inline-start:36px}
+.v #education-management h3{padding-top:clamp(26px,2.6vw,36px)}
+.ed-c{border-top:0;padding-top:0;margin-top:clamp(36px,3.6vw,52px)}
+@media(max-width:860px){.ed-s li,.ed-s li:nth-child(even),.ed-s li:nth-last-child(-n+2){padding:13px 0}}
+.ed-c{margin-top:clamp(56px,6.6vw,100px)}
+.v #education-management{padding-bottom:clamp(60px,5.4vw,84px)}
+.v .ed-b.fc4{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:26px}
+.v .ed-b.fc4>:is(.btn,button){display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:230px;height:54px;min-height:54px;margin:0;padding:0 20px;border-radius:99px;font-size:16.5px;font-weight:700;line-height:1.2;box-shadow:none}
+.ed-b.fc4>button{border:1.5px solid #111827;background:none;color:#111827;font-family:inherit;cursor:pointer;transition:background .25s ease,color .25s ease}
+.ed-b.fc4>button:hover{background:#111827;color:#fff}.ed-b.fc4>button:focus-visible{outline:3px solid #00AEFF;outline-offset:2px}
+@media(max-width:560px){.v .ed-b.fc4{flex-direction:column;align-items:center;gap:12px}.v .ed-b.fc4>:is(.btn,button){width:min(300px,100%)}}
 /* footer: four columns */
 .v footer{background:#0E1626;padding:0;color:#B4BECA}
 .v footer .ft{display:grid;grid-template-columns:1.55fr 1fr 1.15fr 1fr;gap:48px clamp(32px,5vw,84px);padding:clamp(64px,6vw,88px) 0 clamp(52px,5vw,72px);margin:0;border:0}
@@ -2475,6 +2551,7 @@ else start();
 <a data-type="q" href="#courses" data-en="Career Preparation" data-ar="برامج التأهيل المهني">Career Preparation</a>
 <a data-type="d" href="#courses" data-en="Professional Development" data-ar="برامج التطوير المهني">Professional Development</a>
 <a data-type="c" href="#courses" data-en="Certifications" data-ar="الشهادات المهنية">Certifications</a>
+<a href="#education-management" data-en="Education Management &amp; Operations" data-ar="إدارة وتشغيل المنشآت التعليمية">Education Management &amp; Operations</a>
 <a href="#organizations" data-en="For Organizations" data-ar="للمؤسسات">For Organizations</a>
 </div>
 </div>
@@ -2493,6 +2570,7 @@ else start();
 <a data-type="q" href="#courses" data-en="Career Preparation" data-ar="برامج التأهيل المهني">Career Preparation</a>
 <a data-type="d" href="#courses" data-en="Professional Development" data-ar="برامج التطوير المهني">Professional Development</a>
 <a data-type="c" href="#courses" data-en="Certifications" data-ar="الشهادات المهنية">Certifications</a>
+<a href="#education-management" data-en="Education Management &amp; Operations" data-ar="إدارة وتشغيل المنشآت التعليمية">Education Management &amp; Operations</a>
 <a href="#organizations" data-en="For Organizations" data-ar="للمؤسسات">For Organizations</a>
 <a href="#insights" data-en="Insights" data-ar="الرؤى">Insights</a>
 <a href="#about-us" data-en="About us" data-ar="من نحن">About us</a>
@@ -2537,7 +2615,7 @@ else start();
 <div class="center reveal"><span class="eyebrow" data-en="Programmes 2027" data-ar="برامج 2027">Programmes 2027</span>
 <h2 id="cxTitle"></h2>
 <p class="lead" id="cxLead"></p></div>
-<div class="cc-top"><div class="cc-types" role="group"><button type="button" class="cc-type on" data-type="q" data-en="Career Preparation" data-ar="التأهيل المهني">Career Preparation</button><button type="button" class="cc-type" data-type="d" data-en="Professional Development" data-ar="التطوير المهني">Professional Development</button><button type="button" class="cc-type" data-type="c" data-en="Certifications" data-ar="الشهادات المهنية">Certifications</button></div>
+<div class="cc-top"><div class="cc-types" role="group"><button type="button" class="cc-type on" data-type="q" data-en="Career Preparation" data-ar="التأهيل المهني">Career Preparation</button><button type="button" class="cc-type" data-type="d" data-en="Professional Development" data-ar="التطوير المهني">Professional Development</button><button type="button" class="cc-type" data-type="c" data-en="Certifications" data-ar="الشهادات المهنية">Certifications</button><a class="cc-svc" href="#education-management" data-en="Education Management &amp; Operations" data-ar="إدارة وتشغيل المنشآت التعليمية">Education Management &amp; Operations</a></div>
 <div class="sc-side"><label class="course-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="course-q" type="search" autocomplete="off" aria-label="Search programmes"></label></div></div>
 <div class="cb"><button type="button" class="fz fz-p" id="fzP" hidden><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></span></button><button type="button" class="fz fz-n" id="fzN" hidden><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></button><div class="cc-fields" data-sec="d" role="group" aria-label="Fields"></div><div class="cb-m"><div class="cog" id="cxGrid"></div><div class="cb-f"><span id="cxCount" aria-live="polite"></span><nav class="cx-pages" id="cxPages"></nav></div></div><aside class="cb-s" id="cxSide"></aside></div><p class="cx-note" id="cxNote"></p>
 </div></section>
@@ -2581,6 +2659,34 @@ else start();
 <div class="og-fig"><div class="dk-stat-n"><span data-cn="3">3</span></div><p data-en="Cities" data-ar="مدن">Cities</p><small data-en="Riyadh, Khobar, Jeddah, plus virtual" data-ar="الرياض والخبر وجدة، وعن بُعد">Riyadh, Khobar, Jeddah, plus virtual</small></div>
 <div class="og-fig" id="clientStat" hidden><div class="dk-stat-n"></div><p data-en="Client organizations" data-ar="جهة مستفيدة">Client organizations</p><small></small></div>
 </div></div></div></section>
+<section id="education-management"><div class="wrap">
+<div class="center reveal">
+<span class="eyebrow" data-en="CORE SERVICE" data-ar="خدمة رئيسية">CORE SERVICE</span>
+<h2 data-en="Education Management &amp; Operations" data-ar="إدارة وتشغيل المنشآت التعليمية">Education Management &amp; Operations</h2>
+<p class="lead" data-en="Integrated solutions for managing and operating educational facilities, supporting operational efficiency, education quality, and institutional sustainability." data-ar="حلول متكاملة لإدارة وتشغيل المنشآت التعليمية، تدعم كفاءة العمليات وجودة التعليم واستدامة الأداء المؤسسي.">Integrated solutions for managing and operating educational facilities, supporting operational efficiency, education quality, and institutional sustainability.</p></div>
+</div>
+<figure class="ed-v reveal"><img src="assets/education-facility.webp" alt="Bright glass hall with a stone floor and trees outside" width="2200" height="1000" loading="lazy" decoding="async"></figure>
+<div class="wrap">
+<div class="reveal">
+<p class="ed-d" data-en="We provide management and operational services for educational facilities on behalf of their owners, through managing educational and administrative operations, developing programmes, managing resources, and applying quality systems and educational technologies to raise operational efficiency and improve educational outcomes." data-ar="نقدم خدمات إدارة وتشغيل المنشآت التعليمية نيابةً عن أصحابها، من خلال إدارة العمليات التعليمية والإدارية، وتطوير البرامج، وإدارة الموارد، وتطبيق أنظمة الجودة والتقنيات التعليمية، بما يسهم في رفع الكفاءة التشغيلية وتحسين جودة المخرجات التعليمية.">We provide management and operational services for educational facilities on behalf of their owners, through managing educational and administrative operations, developing programmes, managing resources, and applying quality systems and educational technologies to raise operational efficiency and improve educational outcomes.</p>
+<h3 data-en="Scope of services" data-ar="نطاق الخدمات">Scope of services</h3>
+<ul class="ed-s">
+<li><span data-en="Institutional Management &amp; Operations" data-ar="الإدارة والتشغيل المؤسسي">Institutional Management &amp; Operations</span></li>
+<li><span data-en="Educational &amp; Training Operations Management" data-ar="إدارة العمليات التعليمية والتدريبية">Educational &amp; Training Operations Management</span></li>
+<li><span data-en="Programme &amp; Curriculum Development" data-ar="تطوير البرامج والمناهج التعليمية">Programme &amp; Curriculum Development</span></li>
+<li><span data-en="Academic &amp; Administrative Staff Management" data-ar="إدارة الكوادر التعليمية والإدارية">Academic &amp; Administrative Staff Management</span></li>
+<li><span data-en="Quality &amp; Institutional Performance Management" data-ar="إدارة الجودة والأداء المؤسسي">Quality &amp; Institutional Performance Management</span></li>
+<li><span data-en="Educational Systems &amp; Technologies Management" data-ar="إدارة الأنظمة والتقنيات التعليمية">Educational Systems &amp; Technologies Management</span></li>
+<li><span data-en="Certified Trainers &amp; Subject Matter Experts" data-ar="مدربون معتمدون وخبراء متخصصون">Certified Trainers &amp; Subject Matter Experts</span></li>
+<li><span data-en="Executive &amp; Institutional Coaching" data-ar="التوجيه والإرشاد التنفيذي والمؤسسي">Executive &amp; Institutional Coaching</span></li>
+<li><span data-en="Training Materials &amp; Case Studies" data-ar="الحقائب التدريبية ودراسات الحالة">Training Materials &amp; Case Studies</span></li>
+<li><span data-en="Assessment &amp; Impact Reporting" data-ar="تقييم الأثر وتقارير الأداء">Assessment &amp; Impact Reporting</span></li>
+</ul>
+</div>
+<div class="ed-c reveal"><h4 data-en="Applied Case Studies &amp; Materials" data-ar="دراسات الحالة والمواد التطبيقية">Applied Case Studies &amp; Materials</h4><p data-en="Supported by real-world case studies, practical frameworks, and tailored learning materials." data-ar="مدعومة بدراسات حالة واقعية، وأطر عملية، ومواد تعليمية مخصصة.">Supported by real-world case studies, practical frameworks, and tailored learning materials.</p></div>
+<!-- the fc4 class makes the existing code open the "Request a proposal" form instead of course registration -->
+<div class="ed-b fc4"><button type="button" id="caseOpen" aria-haspopup="dialog" data-en="View Case Study" data-ar="عرض دراسة الحالة">View Case Study</button><a class="btn" href="#contactModal" data-open-contact data-en="Request a proposal" data-ar="اطلب عرضًا">Request a proposal</a></div>
+</div></section>
 <section class="mist open" id="faq"><div class="wrap">
 <div class="center reveal">
 <h2 data-en="Frequently asked questions" data-ar="الأسئلة الشائعة">Frequently asked questions</h2>
@@ -2616,6 +2722,12 @@ else start();
 </div>
 </footer>
 <a class="to-top" href="#top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<!-- Education case study window -->
+<div class="modal" id="caseModal" aria-hidden="true" data-lenis-prevent><div class="ecs-w" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+<button type="button" class="ecs-x" id="caseX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="ecs-a"><h3 id="caseTitle" data-en="Operational Transformation of an Educational Facility" data-ar="التحول التشغيلي لمنشأة تعليمية">Operational Transformation of an Educational Facility</h3><p class="ecs-f" data-en="In-Person (Riyadh) | Live Virtual (On Request)" data-ar="حضوري (الرياض) | افتراضي مباشر (عند الطلب)">In-Person (Riyadh) | Live Virtual (On Request)</p><h4 data-en="Challenge" data-ar="التحدي">Challenge</h4><p data-en="Streamline administrative operations, align the curriculum with the goals of the facility, and apply one set of quality standards across the institution." data-ar="تبسيط العمليات الإدارية، ومواءمة المناهج مع أهداف المنشأة، وتطبيق معايير جودة موحدة على مستوى المؤسسة.">Streamline administrative operations, align the curriculum with the goals of the facility, and apply one set of quality standards across the institution.</p></div>
+<div class="ecs-b"><h4 data-en="Solution and case study materials provided" data-ar="الحل ومواد دراسة الحالة المقدمة">Solution and case study materials provided</h4><ul><li data-en="Institutional Operations &amp; Quality Systems Framework" data-ar="إطار العمليات المؤسسية وأنظمة الجودة">Institutional Operations &amp; Quality Systems Framework</li><li data-en="Academic &amp; Administrative Staff Development Toolkit" data-ar="حقيبة تطوير الكوادر التعليمية والإدارية">Academic &amp; Administrative Staff Development Toolkit</li><li data-en="Updated Programme &amp; Curriculum Documentation" data-ar="وثائق محدّثة للبرامج والمناهج">Updated Programme &amp; Curriculum Documentation</li><li data-en="Performance Tracking &amp; Reporting Templates" data-ar="نماذج متابعة الأداء وإعداد التقارير">Performance Tracking &amp; Reporting Templates</li></ul><h4 data-en="Key outcomes" data-ar="أبرز النتائج">Key outcomes</h4><ul><li data-en="Improved operational efficiency and resource management" data-ar="تحسين الكفاءة التشغيلية وإدارة الموارد">Improved operational efficiency and resource management</li><li data-en="Standardized quality assurance across academic departments" data-ar="توحيد ضمان الجودة في الأقسام الأكاديمية">Standardized quality assurance across academic departments</li><li data-en="Enhanced educational outcomes and learner satisfaction" data-ar="تحسين المخرجات التعليمية ورضا المتعلمين">Enhanced educational outcomes and learner satisfaction</li></ul><div class="ecs-n"><button type="button" id="caseClose" data-en="Close" data-ar="إغلاق">Close</button><button type="button" class="ecs-p" id="caseAsk" data-en="Request a proposal" data-ar="طلب عرض">Request a proposal</button></div></div>
+</div></div>
 <div class="modal" id="contactModal" aria-hidden="true"><form class="enquiry" id="enquiryForm" role="dialog" aria-modal="true" aria-labelledby="contactTitle"><div class="ea"><h3 id="contactTitle"></h3><p id="formNote"></p><ol class="es"><li data-en="Fill in the form in two minutes" data-ar="املأ النموذج في دقيقتين">Fill in the form in two minutes</li><li data-en="We contact you within one working day" data-ar="نتواصل معك خلال يوم عمل واحد">We contact you within one working day</li><li data-en="Pay the fee to secure your seat" data-ar="ادفع الرسوم لتأكيد مقعدك">Pay the fee to secure your seat</li></ol><dl class="ec"><div><dt data-en="Phone" data-ar="الهاتف">Phone</dt><dd><a href="tel:+966114924112" dir="ltr">+966 11 492 4112</a></dd></div><div><dt data-en="Email" data-ar="البريد الإلكتروني">Email</dt><dd><a href="mailto:info@drsultanacademy.com" dir="ltr">info@drsultanacademy.com</a></dd></div><div><dt data-en="Working hours" data-ar="أوقات العمل">Working hours</dt><dd data-en="Sunday to Thursday, 9 AM to 5 PM" data-ar="الأحد إلى الخميس، 9 صباحًا إلى 5 مساءً">Sunday to Thursday, 9 AM to 5 PM</dd></div></dl></div><div class="eb"><button type="button" class="contact-x" id="contactX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="gt" id="gt" hidden><h4 data-en="A quick check first" data-ar="تحقق سريع أولًا">A quick check first</h4><p id="gtP"></p><div class="gt-i" id="gtI"><canvas id="gtC" width="600" height="180" role="img"></canvas><button type="button" id="gtR"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7"/></svg></button></div><label for="gtA" id="gtQ"></label><div class="gt-r"><input id="gtA" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="5" dir="ltr"><button type="button" class="btn" id="gtGo" data-en="Continue" data-ar="متابعة">Continue</button></div><p class="gt-e" id="gtE" role="alert"></p><button type="button" class="gt-s" id="gtS"></button></div><div class="hp" aria-hidden="true"><input id="fSite" type="text" tabindex="-1" autocomplete="off"></div><div class="eg"><div class="ef"><label for="fName" data-en="Full name" data-ar="الاسم الكامل">Full name</label><input id="fName" name="name" required autocomplete="name"></div><div class="ef" id="wPhone"><label for="fPhone" data-en="Mobile number" data-ar="رقم الجوال">Mobile number</label><div class="tel" dir="ltr"><span class="tel-c"><b id="fCodeT" aria-hidden="true">+966</b><select id="fCode" name="country" aria-label="Country code" autocomplete="tel-country-code"></select></span><input id="fPhone" name="tel" type="tel" inputmode="tel" required autocomplete="tel-national" placeholder="05xxxxxxxx" dir="ltr"></div></div><div class="ef" id="wMail"><label for="fMail" id="lMail"></label><input id="fMail" name="email" type="email" autocomplete="email" dir="ltr"></div><div class="ef" id="wCity"><label for="fCity" data-en="City or virtual" data-ar="المدينة أو عن بُعد">City or virtual</label><select id="fCity" name="city"></select></div><div class="ef" id="wOrg" hidden><label for="fOrg" id="lOrg"></label><input id="fOrg" name="organization" autocomplete="organization"></div><div class="ef" id="wA" hidden><label for="fA" id="lA"></label><input id="fA" name="detail1"></div><div class="ef" id="wB" hidden><label for="fB" id="lB"></label><input id="fB" name="detail2"></div><div class="ef" id="wCV" hidden><label for="fCV" data-en="Your CV" data-ar="سيرتك الذاتية">Your CV</label><div class="cv"><input id="fCV" name="cv" type="file" accept=".pdf,.doc,.docx"><b data-en="Choose file" data-ar="اختر ملفًا">Choose file</b><span id="cvName" aria-live="polite"></span></div></div><div class="ef w" id="wCourse"><label for="fCourse" data-en="Programme" data-ar="البرنامج">Programme</label><select id="fCourse" name="course"></select><span id="fDur" aria-live="polite"></span></div><div class="ef w" id="wMsg"><label for="fMsg" id="lMsg"></label><textarea id="fMsg" name="message" rows="2"></textarea></div></div><div class="ck"><input type="checkbox" id="fOk" required><label for="fOk" data-en="I agree to the privacy statement" data-ar="أوافق على بيان الخصوصية">I agree to the privacy statement</label><button type="button" id="fRead" data-en="Read it" data-ar="اقرأه">Read it</button></div><button class="btn" id="fSend" type="submit"></button><p class="en" id="fStatus" role="status" hidden></p></div></form></div>
 <div class="modal" id="modal" aria-hidden="true"><div class="modal-card" role="dialog" aria-modal="true"><div id="modalBody"></div></div></div>
 <script>
@@ -8860,6 +8972,7 @@ var FORMS={
  web:[["Report a website problem","الإبلاغ عن مشكلة في الموقع"],["Tell us which page did not work for you and what happened.","أخبرنا بالصفحة التي لم تعمل معك وبما حدث."],["Send report","أرسل البلاغ"]],
  access:[["Accessibility request","طلب ترتيبات خاصة"],["Tell us what would help you take part. You do not need to share a medical condition.","أخبرنا بما يساعدك على المشاركة. ولا يلزمك ذكر حالتك الصحية."],["Send my request","أرسل طلبي"]],
  security:[["Report a security issue","الإبلاغ عن مشكلة أمنية"],["Tell us what you found. Please do not share it with others until we fix it.","أخبرنا بما وجدت، ونرجو عدم مشاركته مع غيرنا حتى نعالجه."],["Send report","أرسل البلاغ"]],
+ case:[["Case study","دراسة حالة"],["Operational Transformation of an Educational Facility","التحول التشغيلي لمنشأة تعليمية"],["",""]],
  callback:[["How can we help?","كيف نساعدك؟"],["Leave your number and your question.","اترك رقمك وسؤالك."],["Send","أرسل"]]
 },formKind="apply";
 /* Two more fields for each form: label in English, label in Arabic, 1 = required. EDIT HERE. */
@@ -8887,12 +9000,14 @@ function gtNew(){var r=function(a,b){return a+Math.random()*(b-a)},A="ACDEFHJKMN
  for(k=0;k<4;k++){x.strokeStyle=k%2?"rgba(0,136,204,.75)":"rgba(17,24,39,.6)";x.lineWidth=r(2.5,4.5);x.beginPath();x.moveTo(-10,r(20,160));x.bezierCurveTo(r(120,220),r(-20,200),r(330,450),r(-20,200),610,r(20,160));x.stroke()}
  gtAsk()}
 function gtAsk(){$("#gtI").hidden=gtSum;$("#gtR").setAttribute("aria-label",t("Show another picture","عرض صورة أخرى"));$("#gtR").title=t("Show another picture","عرض صورة أخرى");$("#gtA").inputMode=gtSum?"numeric":"text";$("#gtC").setAttribute("aria-label",t("Picture with five letters and numbers. If you cannot see it, choose the question below.","صورة فيها خمسة أحرف وأرقام. إذا لم تتمكن من رؤيتها، فاختر السؤال أدناه."));
- $("#gtP").textContent=formKind==="callback"?gtSum?t("Answer this to open the contact form.","أجب عن هذا السؤال لفتح نموذج التواصل."):t("Type what you see in the picture to open the contact form.","اكتب ما تراه في الصورة لفتح نموذج التواصل."):gtSum?gtReg()?t("Answer this to open the registration form.","أجب عن هذا السؤال لفتح نموذج التسجيل."):t("Answer this to open the application form.","أجب عن هذا السؤال لفتح نموذج التقديم."):gtReg()?t("Type what you see in the picture to open the registration form.","اكتب ما تراه في الصورة لفتح نموذج التسجيل."):t("Type what you see in the picture to open the application form.","اكتب ما تراه في الصورة لفتح نموذج التقديم.");
+ $("#gtP").textContent=formKind==="proposal"?gtSum?t("Answer this to open the proposal form.","أجب عن هذا السؤال لفتح نموذج طلب العرض."):t("Type what you see in the picture to open the proposal form.","اكتب ما تراه في الصورة لفتح نموذج طلب العرض."):formKind==="case"?gtSum?t("Answer this to open the case study.","أجب عن هذا السؤال لفتح دراسة الحالة."):t("Type what you see in the picture to open the case study.","اكتب ما تراه في الصورة لفتح دراسة الحالة."):formKind==="callback"?gtSum?t("Answer this to open the contact form.","أجب عن هذا السؤال لفتح نموذج التواصل."):t("Type what you see in the picture to open the contact form.","اكتب ما تراه في الصورة لفتح نموذج التواصل."):gtSum?gtReg()?t("Answer this to open the registration form.","أجب عن هذا السؤال لفتح نموذج التسجيل."):t("Answer this to open the application form.","أجب عن هذا السؤال لفتح نموذج التقديم."):gtReg()?t("Type what you see in the picture to open the registration form.","اكتب ما تراه في الصورة لفتح نموذج التسجيل."):t("Type what you see in the picture to open the application form.","اكتب ما تراه في الصورة لفتح نموذج التقديم.");
  $("#gtQ").textContent=gtSum?t("What is ","كم يساوي ")+gtN[0]+" + "+gtN[1]+t("?","؟"):t("Letters and numbers in the picture","الأحرف والأرقام في الصورة");
  $("#gtS").textContent=gtSum?t("Use the picture instead","استخدم الصورة بدلًا من ذلك"):t("Cannot see the picture? Answer a question instead","لا ترى الصورة؟ أجب عن سؤال بدلًا منها")}
 function gtReg(){return formKind==="apply"||formKind==="course"}
-function gate(){var g=!gtOk&&(gtReg()||formKind==="callback"||formKind==="careers"||formKind==="trainer");$(".eb").classList.toggle("gate",g);$("#gt").hidden=!g;if(g){if(!gtW)gtNew();gtAsk()}}
-function gtCheck(){var v=$("#gtA").value.replace(/[\u0660-\u0669]/g,function(d){return d.charCodeAt(0)-1632}).replace(/\s/g,"").toUpperCase();if(v&&(gtSum?+v===gtN[0]+gtN[1]:v===gtW)){gtOk=true;$("#gtE").textContent="";gate();$("#fName").focus()}else{$("#gtE").textContent=gtSum?t("That is not right. Try this one.","الإجابة غير صحيحة. جرّب هذا السؤال."):t("That does not match. Try the new picture.","لا يطابق الصورة. جرّب الصورة الجديدة.");gtNew();$("#gtA").focus()}}
+function gate(){var g=!gtOk&&(gtReg()||formKind==="callback"||formKind==="proposal"||formKind==="case"||formKind==="careers"||formKind==="trainer");$(".eb").classList.toggle("gate",g);$("#gt").hidden=!g;if(g){if(!gtW)gtNew();gtAsk()}}
+var caseGo=null;
+window.__caseGate=function(go){if(gtOk)return go();caseGo=go;lastContactTrigger=$("#caseOpen");openContactModal(undefined,"case")};
+function gtCheck(){var v=$("#gtA").value.replace(/[\u0660-\u0669]/g,function(d){return d.charCodeAt(0)-1632}).replace(/\s/g,"").toUpperCase();if(v&&(gtSum?+v===gtN[0]+gtN[1]:v===gtW)){gtOk=true;$("#gtE").textContent="";if(formKind==="case"){closeContactModal();if(caseGo)caseGo();return}gate();$("#fName").focus()}else{$("#gtE").textContent=gtSum?t("That is not right. Try this one.","الإجابة غير صحيحة. جرّب هذا السؤال."):t("That does not match. Try the new picture.","لا يطابق الصورة. جرّب الصورة الجديدة.");gtNew();$("#gtA").focus()}}
 $("#gtR").addEventListener("click",function(){$("#gtE").textContent="";gtNew();$("#gtA").focus()});
 $("#gtS").addEventListener("click",function(){gtSum=!gtSum;$("#gtE").textContent="";gtNew();$("#gtA").focus()});
 $("#gtGo").addEventListener("click",gtCheck);
@@ -8913,7 +9028,7 @@ function formFields(){var k=formKind,O=k==="proposal"||k==="partner",R=k==="appl
 var short=function(d){return lang==="ar"?d:d.replace(/January|February|August|September|October|November|December/g,function(m){return m==="September"?"Sept":m.slice(0,3)}).replace(" to "," – ")};
 function showDur(){var v=$("#fCourse").value,p=v===""?null:PROGRAMS[+v];$("#fDur").textContent=p&&p.dates?short(two(p.dates)):""}
 $("#fCourse").addEventListener("change",showDur);
-function formText(){formFields();gate();cvText();var fa=$("#fA"),jb=formKind==="careers"&&jobPick;if(jb){fa.value=jobPick;$("#lA").textContent=t("Job","الوظيفة")}else if(fa.readOnly)fa.value="";fa.readOnly=!!jb;var f=FORMS[formKind]||FORMS.apply;$("#contactTitle").textContent=t(f[0][0],f[0][1]);$("#formNote").textContent=jb?t("Your application for: ","طلبك على وظيفة: ")+jobPick:t(f[1][0],f[1][1]);$("#fSend").textContent=t(f[2][0],f[2][1]);$("#contactX").setAttribute("aria-label",t("Close","إغلاق"))}
+function formText(){$(".es").style.display=formKind==="case"?"none":"";formFields();gate();cvText();var fa=$("#fA"),jb=formKind==="careers"&&jobPick;if(jb){fa.value=jobPick;$("#lA").textContent=t("Job","الوظيفة")}else if(fa.readOnly)fa.value="";fa.readOnly=!!jb;var f=FORMS[formKind]||FORMS.apply;$("#contactTitle").textContent=t(f[0][0],f[0][1]);$("#formNote").textContent=jb?t("Your application for: ","طلبك على وظيفة: ")+jobPick:t(f[1][0],f[1][1]);$("#fSend").textContent=t(f[2][0],f[2][1]);$("#contactX").setAttribute("aria-label",t("Close","إغلاق"))}
 function openContactModal(courseIdx,kind){
  formKind=kind||(typeof courseIdx==="number"&&!isNaN(courseIdx)?(PROGRAMS[courseIdx].full?"wait":"course"):"apply");formText();$(".eb").scrollTop=0;
  if(typeof courseIdx==="number"&&!isNaN(courseIdx))$("#fCourse").value=String(courseIdx);showDur();
@@ -9083,5 +9198,24 @@ setTimeout(function(){
 })();
 </script>
 
+<script>
+/* Education case study window */
+(function(){
+ var m=document.getElementById("caseModal"),o=document.getElementById("caseOpen"),x=document.getElementById("caseX");
+ if(!m||!o)return;
+ function show(){x.setAttribute("aria-label",document.documentElement.dir==="rtl"?"إغلاق":"Close");m.classList.add("open");m.setAttribute("aria-hidden","false");document.body.style.overflow=document.documentElement.style.overflow="hidden";m.querySelectorAll(".ecs-w,.ecs-a,.ecs-b").forEach(function(e){e.scrollTop=0});setTimeout(function(){x.focus({preventScroll:true})},60)}
+ function hide(){if(!m.classList.contains("open"))return;m.classList.remove("open");m.setAttribute("aria-hidden","true");document.body.style.overflow=document.documentElement.style.overflow="";o.focus({preventScroll:true})}
+ o.addEventListener("click",function(){window.__caseGate(show)});x.addEventListener("click",hide);
+ document.getElementById("caseClose").addEventListener("click",hide);
+ document.getElementById("caseAsk").addEventListener("click",function(){hide();document.querySelector("#education-management .ed-b a").click()});
+ m.addEventListener("click",function(e){if(e.target===m)hide()});
+ document.addEventListener("keydown",function(e){
+  if(!m.classList.contains("open"))return;
+  if(e.key==="Escape")hide();
+  else if(e.key==="Tab"){var b=m.querySelectorAll("button"),f=b[0],l=b[b.length-1];
+   if(e.shiftKey&&document.activeElement===f){e.preventDefault();l.focus()}else if(!e.shiftKey&&document.activeElement===l){e.preventDefault();f.focus()}}
+ });
+})();
+</script>
 </body>
 </html>
